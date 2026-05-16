@@ -1,0 +1,8 @@
+{
+  "name": "GenHabit",
+  "description": "A premium, futuristic habit tracker with glassmorphism, animated streaks, and addictive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
